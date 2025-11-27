@@ -1,0 +1,31 @@
+{
+  "title": "PSN Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "npsso": {
+      "title": "NPSSO Token",
+      "type": "string",
+      "description": "Your 64-character Sony Authentication Token.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "username": {
+      "title": "Target Username",
+      "type": "string",
+      "description": "The PSN ID you want to scrape.",
+      "editor": "textfield"
+    },
+    "maxGames": {
+      "title": "Max Games to Scrape",
+      "type": "integer",
+      "description": "Limit how many games to fetch deep trophy data for (to save time). Set to 0 for all.",
+      "default": 5,
+      "minimum": 0
+    }
+  },
+  "required": [
+    "npsso",
+    "username"
+  ]
+}

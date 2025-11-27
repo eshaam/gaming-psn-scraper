@@ -1,0 +1,22 @@
+{
+	"actorSpecification": 1,
+	"name": "gaming-psn-scraper",
+	"title": "PSN Trophy & Profile Scraper",
+	"description": "Scrapes PlayStation Network profiles for user stats, game lists, and individual trophy details using the official PSN API.",
+	"version": "0.0",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "js-empty",
+		"generatedBy": "<FILL-IN-MODEL>"
+	},
+	"input": "./input_schema.json",
+	"storages": {
+		"dataset": {
+			"actorSpecification": 1,
+			"title": "PSN Games List",
+			"description": "A list of all games played by the user with progress stats.",
+			"schema": "./OUTPUT_SCHEMA.json"
+		}
+	},
+	"dockerfile": "../Dockerfile"
+}
