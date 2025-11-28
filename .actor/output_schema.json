@@ -1,0 +1,75 @@
+{
+  "title": "PSN Game Progress Schema",
+  "type": "object",
+  "schemaVersion": 1,
+  "description": "A flattened table where each row represents a unique game played by the user, combined with their user profile stats.",
+  "properties": {
+    "User Name": {
+      "type": "string",
+      "description": "The PSN Online ID of the user.",
+      "example": "Eshaam_za"
+    },
+    "User Level": {
+      "type": "integer",
+      "description": "The user's overall trophy level.",
+      "example": 342
+    },
+    "User Total Trophies": {
+      "type": "integer",
+      "description": "The sum of all trophies earned by the user across all games.",
+      "example": 4500
+    },
+    "Game Title": {
+      "type": "string",
+      "description": "The name of the game.",
+      "example": "Elden Ring"
+    },
+    "Platform": {
+      "type": "string",
+      "description": "The console platform for this specific game list.",
+      "example": "PS5"
+    },
+    "Progress %": {
+      "type": "integer",
+      "description": "Percentage of trophies earned in this game (0-100).",
+      "example": 45
+    },
+    "Earned Total": {
+      "type": "integer",
+      "description": "Total trophies earned in this specific game.",
+      "example": 12
+    },
+    "Platinums": {
+      "type": "integer",
+      "description": "Number of Platinum trophies earned in this game.",
+      "example": 0
+    },
+    "Golds": {
+      "type": "integer",
+      "description": "Number of Gold trophies earned in this game.",
+      "example": 2
+    },
+    "Silvers": {
+      "type": "integer",
+      "description": "Number of Silver trophies earned in this game.",
+      "example": 5
+    },
+    "Bronzes": {
+      "type": "integer",
+      "description": "Number of Bronze trophies earned in this game.",
+      "example": 5
+    },
+    "Last Updated": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp of the last trophy earned or game activity.",
+      "example": "2025-11-23T07:24:37Z"
+    }
+  },
+  "required": [
+    "User Name",
+    "Game Title",
+    "Platform",
+    "Progress %"
+  ]
+}

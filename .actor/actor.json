@@ -11,12 +11,7 @@
 	},
 	"input": "./input_schema.json",
 	"storages": {
-		"dataset": {
-			"actorSpecification": 1,
-			"title": "PSN Games List",
-			"description": "A list of all games played by the user with progress stats.",
-			"schema": "./OUTPUT_SCHEMA.json"
-		}
+		"dataset": "./output_schema.json"
 	},
 	"dockerfile": "../Dockerfile"
 }
